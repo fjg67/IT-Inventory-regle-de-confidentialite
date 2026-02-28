@@ -1,0 +1,253 @@
+c<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez l'équipe IT-Inventory — Support, questions sur la confidentialité et demandes générales.">
+    <meta name="author" content="IT-Inventory">
+    <meta name="theme-color" content="#172554">
+
+    <meta property="og:title" content="Contact — IT-Inventory">
+    <meta property="og:description" content="Contactez l'équipe IT-Inventory pour toute question.">
+    <meta property="og:type" content="website">
+
+    <title>Contact — IT-Inventory</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <svg class="logo-icon" viewBox="0 0 42 42" fill="none"><rect width="42" height="42" rx="10" fill="url(#logoGrad)"/><path d="M14 13h2v16h-2V13zm6 0h6v2h-4v5h3.5v2H20v7h6v2h-6V13z" fill="white" opacity="0.95"/><defs><linearGradient id="logoGrad" x1="0" y1="0" x2="42" y2="42"><stop offset="0%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></linearGradient></defs></svg>
+                    <span class="logo-text">IT<span>-Inventory</span></span>
+                </a>
+                <nav class="nav" id="mainNav">
+                    <a href="index.html" class="nav-link" data-i18n="nav.privacy">Confidentialité</a>
+                    <a href="terms.html" class="nav-link" data-i18n="nav.terms">Conditions</a>
+                    <a href="legal.html" class="nav-link" data-i18n="nav.legal">Mentions légales</a>
+                    <a href="contact.html" class="nav-link active" data-i18n="nav.contact">Contact</a>
+                </nav>
+                <div class="lang-toggle">
+                    <button class="lang-btn active" data-lang="fr">FR</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-nav-overlay" id="mobileNav">
+        <a href="index.html" class="nav-link" data-i18n="nav.mobile.privacy">Confidentialité</a>
+        <a href="terms.html" class="nav-link" data-i18n="nav.mobile.terms">Conditions d'utilisation</a>
+        <a href="legal.html" class="nav-link" data-i18n="nav.mobile.legal">Mentions légales</a>
+        <a href="contact.html" class="nav-link active" data-i18n="nav.mobile.contact">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-gradient-line"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-i18n="contact.hero.badge">
+                    <svg viewBox="0 0 20 20" fill="currentColor"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+                    Support
+                </div>
+                <h1 class="hero-title" data-i18n="contact.hero.title">
+                    Nous<br><span class="gradient-text">Contacter</span>
+                </h1>
+                <p class="hero-subtitle" data-i18n="contact.hero.subtitle">
+                    Une question, une demande relative à vos données ou un problème technique ? Notre équipe est à votre écoute.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN -->
+    <main class="main">
+        <div class="container">
+            <div class="content-wrapper" style="grid-template-columns: 1fr;">
+
+                <article class="content" style="max-width: 960px; margin: 0 auto;">
+
+                    <!-- Contact Cards -->
+                    <section class="section reveal">
+                        <span class="section-number" data-i18n="contact.s1.number">Nos coordonnées</span>
+                        <h2 class="section-title" data-i18n="contact.s1.title">Comment nous joindre</h2>
+                        <div class="section-content">
+                            <div class="contact-grid">
+                                <div class="contact-card">
+                                    <div class="contact-icon-wrap">
+                                        <svg fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                        </svg>
+                                    </div>
+                                    <h4 data-i18n="contact.card1.title">Support général</h4>
+                                    <a href="mailto:florian.jove.garcia@gmail.com">florian.jove.garcia@gmail.com</a>
+                                    <p style="margin-top:0.5rem; font-size:0.85rem;" data-i18n="contact.card1.text">Réponse sous 24-48h ouvrées</p>
+                                </div>
+
+                                <div class="contact-card">
+                                    <div class="contact-icon-wrap">
+                                        <svg fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                        </svg>
+                                    </div>
+                                    <h4 data-i18n="contact.card2.title">Données personnelles</h4>
+                                    <a href="mailto:florian.jove.garcia@gmail.com">florian.jove.garcia@gmail.com</a>
+                                    <p style="margin-top:0.5rem; font-size:0.85rem;" data-i18n="contact.card2.text">RGPD, droits d'accès, suppression</p>
+                                </div>
+
+                                <div class="contact-card">
+                                    <div class="contact-icon-wrap">
+                                        <svg fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M14.243 5.757a6 6 0 10-.986 9.284 1 1 0 111.087 1.678A8 8 0 1118 10a3 3 0 01-4.8 2.401A4 4 0 1114 10a1 1 0 102 0c0-1.537-.586-3.07-1.757-4.243zM12 10a2 2 0 10-4 0 2 2 0 004 0z" clip-rule="evenodd"/>
+                                        </svg>
+                                    </div>
+                                    <h4 data-i18n="contact.card3.title">DPO</h4>
+                                    <a href="mailto:florian.jove.garcia@gmail.com">florian.jove.garcia@gmail.com</a>
+                                    <p style="margin-top:0.5rem; font-size:0.85rem;" data-i18n="contact.card3.text">Délégué à la Protection des Données</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Contact Form -->
+                    <section class="section reveal">
+                        <span class="section-number" data-i18n="contact.s2.number">Formulaire</span>
+                        <h2 class="section-title" data-i18n="contact.s2.title">Envoyez-nous un message</h2>
+                        <div class="section-content">
+                            <div class="contact-form-section">
+                                <form id="contactForm" action="#" method="POST" novalidate>
+                                    <div class="form-group">
+                                        <label class="form-label" for="name" data-i18n="contact.form.name">Nom complet *</label>
+                                        <input type="text" id="name" name="name" class="form-input" placeholder="Jean Dupont" data-i18n-placeholder="contact.form.name.placeholder" required>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label" for="email" data-i18n="contact.form.email">Adresse email *</label>
+                                        <input type="email" id="email" name="email" class="form-input" placeholder="jean.dupont@email.com" data-i18n-placeholder="contact.form.email.placeholder" required>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label" for="subject" data-i18n="contact.form.subject">Objet *</label>
+                                        <select id="subject" name="subject" class="form-select" required>
+                                            <option value="" disabled selected data-i18n="contact.form.subject.default">Sélectionnez un objet</option>
+                                            <option value="support" data-i18n="contact.form.subject.support">Support technique</option>
+                                            <option value="privacy" data-i18n="contact.form.subject.privacy">Données personnelles / RGPD</option>
+                                            <option value="bug" data-i18n="contact.form.subject.bug">Signaler un bug</option>
+                                            <option value="feature" data-i18n="contact.form.subject.feature">Suggestion de fonctionnalité</option>
+                                            <option value="partnership" data-i18n="contact.form.subject.partnership">Partenariat</option>
+                                            <option value="other" data-i18n="contact.form.subject.other">Autre</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label" for="message" data-i18n="contact.form.message">Message *</label>
+                                        <textarea id="message" name="message" class="form-textarea" placeholder="Décrivez votre demande en détail…" data-i18n-placeholder="contact.form.message.placeholder" required></textarea>
+                                    </div>
+
+                                    <div class="form-group" style="margin-bottom:0;">
+                                        <button type="submit" class="form-submit" data-i18n="contact.form.submit">
+                                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20"><path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/></svg>
+                                            Envoyer le message
+                                        </button>
+                                    </div>
+                                </form>
+
+                                <div class="info-box" style="margin-top: 2rem;">
+                                    <svg class="box-icon" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+                                    <div>
+                                        <strong data-i18n="contact.form.info.title">Délai de réponse</strong>
+                                        <p data-i18n="contact.form.info.text">
+                                            Nous nous engageons à répondre à toute demande dans un délai de 48 heures ouvrées.
+                                            Pour les demandes relatives à vos données personnelles (RGPD), le délai légal est de 30 jours.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Address -->
+                    <section class="section reveal">
+                        <span class="section-number" data-i18n="contact.s3.number">Adresse</span>
+                        <h2 class="section-title" data-i18n="contact.s3.title">Adresse Postale</h2>
+                        <div class="section-content">
+                            <div class="contact-card" style="text-align:left; max-width:400px;">
+                                <div class="contact-icon-wrap" style="margin:0 0 1rem 0;">
+                                    <svg fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                                <h4 data-i18n="contact.address.title">IT-Inventory</h4>
+                                <p data-i18n="contact.address.text">
+                                    [Votre adresse]<br>
+                                    [Code postal] [Ville]<br>
+                                    France
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <svg class="logo-icon" viewBox="0 0 42 42" fill="none"><rect width="42" height="42" rx="10" fill="url(#logoGrad2)"/><path d="M14 13h2v16h-2V13zm6 0h6v2h-4v5h3.5v2H20v7h6v2h-6V13z" fill="white" opacity="0.95"/><defs><linearGradient id="logoGrad2" x1="0" y1="0" x2="42" y2="42"><stop offset="0%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#3B82F6"/></linearGradient></defs></svg>
+                        <span class="logo-text" style="color:white;">IT<span style="color:var(--primary-300);">-Inventory</span></span>
+                    </a>
+                    <p data-i18n="footer.brand.desc">Gestion de stock IT professionnelle.<br>Conçue pour les équipes terrain.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.legal.title">Légal</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-i18n="footer.legal.privacy">Règles de confidentialité</a></li>
+                        <li><a href="terms.html" data-i18n="footer.legal.terms">Conditions d'utilisation</a></li>
+                        <li><a href="legal.html" data-i18n="footer.legal.legal">Mentions légales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.support.title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="contact.html" data-i18n="footer.support.contact">Contact</a></li>
+                        <li><a href="mailto:florian.jove.garcia@gmail.com" data-i18n="footer.support.tech">Support technique</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.app.title">Application</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" data-i18n="footer.app.store">Google Play Store</a></li>
+                        <li><a href="#" data-i18n="footer.app.docs">Documentation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.bottom.rights">&copy; 2026 IT-Inventory. Tous droits réservés.</p>
+                <p data-i18n="footer.bottom.made">Fait avec soin pour les professionnels IT</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Retour en haut">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"/></svg>
+    </button>
+
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
